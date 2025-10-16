@@ -33,14 +33,12 @@ Your repository must contain the following structure:
 your-repo/
 ├── main.py              # Entry point with FastAPI app
 ├── requirements.txt     # Python dependencies
-└── [your other files]   # Your application code (including dist/static assets)
+└── [your other files]   # Your application code
 ```
 
 ### main.py - The Entry Point
 
 The container expects a FastAPI application instance named `app` in a file called `main.py`. This is the **most important requirement**.
-
-Static assets should be committed.
 
 **Minimal Example:**
 
